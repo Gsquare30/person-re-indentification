@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Dataset folders
+data/
+
+# ML model files
+*.pt
+*.pth
+*.ckpt
+
+# Logs and outputs
+logs/
+runs/
+outputs/
+checkpoints/
+
+# Images (dataset)
+*.jpg
+*.jpeg
+*.png
+*.bmp
+
+# System files
+.DS_Store
+
+# IDE
+.idea/
